@@ -1,0 +1,12 @@
+.card { 
+   
+    background-color: #8360b4;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    box-shadow: 20px 20px 60px  #541919;
+    }
+
+.button {
+    background-color: #2ebf91;
+    }   
